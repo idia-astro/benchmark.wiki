@@ -15,6 +15,10 @@ Once we have a standardized test or set of tests, we can easily benchmark the pe
 The development is split in to multiple stages. 
 [IDIA Benchmarking Plan](https://docs.google.com/document/d/1mbSGbgLpDXQFvj4DZM85WFREt6_8NGP65LhaZDj8KhE)
 
+### Example Notebook
+
+An example notebook showing the various uses and output is available in the github repository: [Benchmarking Example Notebook](https://github.com/idia-astro/benchmark/blob/master/examples/benchmark-example.ipynb)
+
 ## Profiling Scheme
 
 ## Control Tools
