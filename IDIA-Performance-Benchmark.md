@@ -38,6 +38,16 @@ output_notebook()
 res.visualize()
 ```
 
+### Control the Number of Threads
+
+The code below limits the number of OMP threads.
+```
+import utils
+omp = utils.OpenMPRuntime()
+print "OMP max threads: {}".format( omp.omp_get_max_threads() )
+omp.omp_set_num_threads(2)
+```
+
 ## Profiling Scheme
 
 ## Control Tools
