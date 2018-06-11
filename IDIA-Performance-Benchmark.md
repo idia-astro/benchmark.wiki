@@ -33,6 +33,10 @@ An example notebook showing the various uses and output is available in the gith
 2. Memory
 3. IO / Disk Speed
 
+![benchmark cpu plot](https://raw.githubusercontent.com/idia-astro/benchmark/master/examples/bokeh_plot_cpu.png)
+![benchmark cpu plot](https://raw.githubusercontent.com/idia-astro/benchmark/master/examples/bokeh_plot_io.png)
+![benchmark cpu plot](https://raw.githubusercontent.com/idia-astro/benchmark/master/examples/bokeh_plot_memory.png)
+
 ## Performance Data 
 Data is returned in two primary forms: as a set of pre-defined statistics defining the performance of a particular test, and a set of time-series plots detailing the resource usage over the run time of a test.  The metrics are returned from the 'execute' functions.  They are also optionally written to a 'CSV' file or a MongoDB database.  
 
