@@ -12,8 +12,10 @@ Once we have a standardized test or set of tests, we can easily benchmark the pe
 
 ## Development Plan
 
-The development is split in to multiple stages. 
-[IDIA Benchmarking Plan](https://docs.google.com/document/d/1mbSGbgLpDXQFvj4DZM85WFREt6_8NGP65LhaZDj8KhE)
+The development is split in to multiple stages. The plan is documented here,  [IDIA Benchmarking Plan](https://docs.google.com/document/d/1mbSGbgLpDXQFvj4DZM85WFREt6_8NGP65LhaZDj8KhE).
+
+### Repository
+The github repository is here: [IDIA Benchmarking](https://github.com/idia-astro/benchmark).
 
 ### Example Notebook
 
