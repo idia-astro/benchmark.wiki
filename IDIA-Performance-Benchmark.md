@@ -1,0 +1,17 @@
+# Introduction
+
+This project addresses multiple issue relating to testing and benchmarking of the pipeline system.  The primary goal is to develop a tool that serves as a standard benchmark representative of the performance of most pipeline tasks.  This tool would be comprised of a standard data set, a pipeline task, and an environment profile detailing the hardware, operating system and any virtual environment typically used to execute pipeline tasks.  Initially we want to use simulated data so that we have complete understanding of the input data we use for testing, and so that we can scale the dataset in a natural way.  Eventually we may need to add tests consisting of “real” experimental data.  The code we want to test consists of a radio astronomy analysis task of representative complexity. 
+
+The output of each test should consist of the following: 
+A one-line summary in CSV format that describes the system being tested, including hardware configuration, software, and container environments used, as well as a set of metrics that measure system runtime performance.  This data can also be stored in a document-database so that multiple tests can be used to construct higher-level tools such as dashboards.
+ 
+In addition to metrics, a set of graphs or data sets for each test, profiling the i/o, memory, and cpu usage and other key metrics over the runtime of the test.
+A file describing the environment and configuration used to run the test with sufficient detail to reproduce the test at a later time.
+
+Once we have a standardized test or set of tests, we can easily benchmark the performance of the system.  There are a variety of use cases for a standard benchmark.  As we implement or upgrade a new component in our technology stack, we run a benchmark test to evaluate the performance impact on the end user.  We could also set up an automated test suite which runs on a periodic (daily, weekly, or monthly) basis to monitor degradation or changes in performance due to unforeseen reasons.  It can also be used to define optimization criteria to choose parallelization schemes, or to provide evidence for other technical questions. 
+
+# Metrics
+
+1. CPU
+2. Memory
+3. IO / Disk Speed
