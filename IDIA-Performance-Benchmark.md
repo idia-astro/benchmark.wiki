@@ -12,8 +12,8 @@ Once we have a standardized test or set of tests, we can easily benchmark the pe
 
 ## Development Plan
 
-The development is split in to multiple stages.  [https://docs.google.com/document/d/1mbSGbgLpDXQFvj4DZM85WFREt6_8NGP65LhaZDj8KhE/edit?usp=sharing](IDIA Benchmarking Plan
- Google Doc)
+The development is split in to multiple stages. 
+[IDIA Benchmarking Plan](https://docs.google.com/document/d/1mbSGbgLpDXQFvj4DZM85WFREt6_8NGP65LhaZDj8KhE)
 
 ## Profiling Scheme
 
