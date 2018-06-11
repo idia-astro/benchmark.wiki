@@ -30,6 +30,14 @@ import benchmark
 mybenchmark = benchmark.Benchmark()
 res = mybenchmark.execute_function(run_sim_test)
 ```
+To print the pre-defined visualisations to your environment, execute the following lines of code. 
+
+```
+from bokeh.io import output_notebook
+output_notebook()
+res.visualize()
+```
+
 
 ## Profiling Scheme
 
