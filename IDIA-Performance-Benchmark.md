@@ -23,6 +23,7 @@ An example notebook showing the various uses and output is available in the gith
 
 ## Usage
 ### Basic Test
+To run a basic test from within a notebook, one can pass a function to the benchmarking class.  The code in the function will be run in a new process, which will be killed after the test is completed.  For example, if you put a `tclean` call inside a function called `run_sim_test`, you can run the full battery of tests with the following code:
 
 ```
 import benchmark
