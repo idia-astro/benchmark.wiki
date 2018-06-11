@@ -21,6 +21,15 @@ The github repository is here: [IDIA Benchmarking](https://github.com/idia-astro
 
 An example notebook showing the various uses and output is available in the github repository: [Benchmarking Example Notebook](https://github.com/idia-astro/benchmark/blob/master/examples/benchmark-example.ipynb)
 
+## Usage
+### Basic Test
+
+```
+import benchmark
+mybenchmark = benchmark.Benchmark()
+res = mybenchmark.execute_function(run_sim_test)
+```
+
 ## Profiling Scheme
 
 ## Control Tools
