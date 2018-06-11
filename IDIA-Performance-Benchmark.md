@@ -10,6 +10,11 @@ A file describing the environment and configuration used to run the test with su
 
 Once we have a standardized test or set of tests, we can easily benchmark the performance of the system.  There are a variety of use cases for a standard benchmark.  As we implement or upgrade a new component in our technology stack, we run a benchmark test to evaluate the performance impact on the end user.  We could also set up an automated test suite which runs on a periodic (daily, weekly, or monthly) basis to monitor degradation or changes in performance due to unforeseen reasons.  It can also be used to define optimization criteria to choose parallelization schemes, or to provide evidence for other technical questions. 
 
+## Development Plan
+
+The development is split in to multiple stages.  [https://docs.google.com/document/d/1mbSGbgLpDXQFvj4DZM85WFREt6_8NGP65LhaZDj8KhE/edit?usp=sharing](IDIA Benchmarking Plan
+ Google Doc)
+
 ## Profiling Scheme
 
 ## Control Tools
