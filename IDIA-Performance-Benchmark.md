@@ -38,12 +38,15 @@ output_notebook()
 res.visualize()
 ```
 
-
 ## Profiling Scheme
 
 ## Control Tools
 1. Process / thread control
+    Control the number of processes and threads that are used by parallelisation frameworks like OpenMP and MPI.  The number of threads and CPU affinity can be controlled using a utility tool available in the `benchmark` framework called `omp`.
 2. Memory management
+    Manage a set of child processes which can be started and stopped in order to measure memory accurately.  
+3. Simulation
+
 
 ## Metrics
 
