@@ -22,7 +22,7 @@ The github repository is here: [IDIA Benchmarking](https://github.com/idia-astro
 An example notebook showing the various uses and output is available in the github repository: [Benchmarking Example Notebook](https://github.com/idia-astro/benchmark/blob/master/examples/benchmark-example.ipynb)
 
 ## Usage
-### Basic Test
+#### Basic Test
 To run a basic test from within a notebook, one can pass a function to the benchmarking class.  The code in the function will be run in a new process, which will be killed after the test is completed.  For example, if you put a `tclean` call inside a function called `run_sim_test`, you can run the full battery of tests with the following code:
 
 ```
@@ -38,7 +38,7 @@ output_notebook()
 res.visualize()
 ```
 
-### Control the Number of Threads
+#### Control the Number of Threads
 
 The code below limits the number of OMP threads.
 ```
