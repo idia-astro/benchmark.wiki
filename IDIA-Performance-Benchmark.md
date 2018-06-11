@@ -10,8 +10,20 @@ A file describing the environment and configuration used to run the test with su
 
 Once we have a standardized test or set of tests, we can easily benchmark the performance of the system.  There are a variety of use cases for a standard benchmark.  As we implement or upgrade a new component in our technology stack, we run a benchmark test to evaluate the performance impact on the end user.  We could also set up an automated test suite which runs on a periodic (daily, weekly, or monthly) basis to monitor degradation or changes in performance due to unforeseen reasons.  It can also be used to define optimization criteria to choose parallelization schemes, or to provide evidence for other technical questions. 
 
-# Metrics
+## Profiling Scheme
+
+## Control Tools
+1. Process / thread control
+2. Memory management
+
+## Metrics
 
 1. CPU
 2. Memory
 3. IO / Disk Speed
+
+## Performance Data 
+Data is returned in two primary forms: as a set of pre-defined statistics defining the performance of a particular test, and a set of time-series plots detailing the resource usage over the run time of a test.  The metrics are returned from the 'execute' functions.  They are also optionally written to a 'CSV' file or a MongoDB database.  
+
+* CSV file 
+* MongoDB
